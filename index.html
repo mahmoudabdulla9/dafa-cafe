@@ -5,28 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>دفا | Dafa Café</title>
   <meta name="description" content="دفا — كافيه هادي لصباحات دافية. قهوة مختصة، حلويات طازة، وجو يريّح.">
+  <meta name="theme-color" content="#FAF5EE">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:title" content="دفا | Dafa Café">
+  <meta property="og:description" content="قهوة محضّرة بهدوء، ريحة بن طازة، وركن يريّحك.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&family=Montserrat:wght@500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
 <!-- Logo shapes, reused everywhere with <use> -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="dafa-mark" viewBox="0 -210 380 215">
-    <path fill="currentColor" d="M16.25 0Q16.25 0 13.75 -0.13Q11.25 -0.25 8.75 -1.5Q6.25 -2.75 6.25 -5.75L6.25 -192.25L41.25 -200L41.25 -35L61.25 -35L61.25 0L16.25 0ZM113.75 -135.5Q107.75 -135.5 103.5 -139.75Q99.25 -144 99.25 -150Q99.25 -156 103.5 -160.25Q107.75 -164.5 113.75 -164.5Q119.75 -164.5 124 -160.25Q128.25 -156 128.25 -150Q128.25 -144 124 -139.75Q119.75 -135.5 113.75 -135.5ZM51.25 0L51.25 -35L121.25 -35L121.25 -67L156.25 -85L156.25 -5.75Q156.25 -2.75 153.75 -1.5Q151.25 -0.25 148.75 -0.13Q146.25 0 146.25 0L51.25 0ZM114.06 -42.5Q102.38 -42.5 92.69 -48.25Q83 -54 77.13 -63.7Q71.25 -73.41 71.25 -84.94Q71.25 -96.75 77.13 -106.43Q83 -116.11 92.75 -121.81Q102.5 -127.5 114.13 -127.5Q125.75 -127.5 135.25 -121.75Q144.75 -116 150.5 -106.42Q156.25 -96.84 156.25 -85Q156.25 -73.25 150.5 -63.63Q144.75 -54 135.25 -48.25Q125.75 -42.5 114.06 -42.5ZM114 -77.5Q117.25 -77.5 119.25 -79.67Q121.25 -81.85 121.25 -85Q121.25 -88.15 119.25 -90.33Q117.25 -92.5 114 -92.5Q110.74 -92.5 108.5 -90.33Q106.25 -88.15 106.25 -85Q106.25 -81.85 108.5 -79.67Q110.74 -77.5 114 -77.5ZM168.75 0L189.75 -35L338.75 -35Q339 -41.75 334.63 -45.88Q330.25 -50 316.25 -50L196.25 -50L235.25 -115L237.75 -113.25L224.75 -85L316.25 -85Q334.75 -85 346 -79.75Q357.25 -74.5 363.130 -65.75Q369 -57 371.25 -46.5Q373.5 -36 373.63 -25.38Q373.75 -14.75 373.75 -5.75Q373.75 -2.75 371.25 -1.5Q368.75 -0.25 366.25 -0.13Q363.75 0 363.75 0L168.75 0Z"/>
+    <path fill="currentColor" d="M16.25 0Q16.25 0 13.75 -0.13Q11.25 -0.25 8.75 -1.5Q6.25 -2.75 6.25 -5.75L6.25 -192.25L41.25 -200L41.25 -35L61.25 -35L61.25 0L16.25 0ZM113.75 -135.5Q107.75 -135.5 103.5 -139.75Q99.25 -144 99.25 -150Q99.25 -156 103.5 -160.25Q107.75 -164.5 113.75 -164.5Q119.75 -164.5 124 -160.25Q128.25 -156 128.25 -150Q128.25 -144 124 -139.75Q119.75 -135.5 113.75 -135.5ZM51.25 0L51.25 -35L121.25 -35L121.25 -67L156.25 -85L156.25 -5.75Q156.25 -2.75 153.75 -1.5Q151.25 -0.25 148.75 -0.13Q146.25 0 146.25 0L51.25 0ZM114.06 -42.5Q102.38 -42.5 92.69 -48.25Q83 -54 77.13 -63.7Q71.25 -73.41 71.25 -84.94Q71.25 -96.75 77.13 -106.43Q83 -116.11 92.75 -121.81Q102.5 -127.5 114.13 -127.5Q125.75 -127.5 135.25 -121.75Q144.75 -116 150.5 -106.42Q156.25 -96.84 156.25 -85Q156.25 -73.25 150.5 -63.63Q144.75 -54 135.25 -48.25Q125.75 -42.5 114.06 -42.5ZM114 -77.5Q117.25 -77.5 119.25 -79.67Q121.25 -81.85 121.25 -85Q121.25 -88.15 119.25 -90.33Q117.25 -92.5 114 -92.5Q110.74 -92.5 108.5 -90.33Q106.25 -88.15 106.25 -85Q106.25 -81.85 108.5 -79.67Q110.74 -77.5 114 -77.5ZM168.75 0L189.75 -35L338.75 -35Q339 -41.75 334.63 -45.88Q330.25 -50 316.25 -50L196.25 -50L235.25 -115L237.75 -113.25L224.75 -85L316.25 -85Q334.75 -85 346 -79.75Q357.25 -74.5 363.13 -65.75Q369 -57 371.25 -46.5Q373.5 -36 373.63 -25.38Q373.75 -14.75 373.75 -5.75Q373.75 -2.75 371.25 -1.5Q368.75 -0.25 366.25 -0.13Q363.75 0 363.75 0L168.75 0Z"/>
   </symbol>
   <symbol id="steam" viewBox="0 0 120 96">
     <g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round">
-      <path class="s1" d="M30 88 C 14 70, 46 58, 30 40 C 18 26, 38 16, 32 6"/>
-      <path class="s2" d="M60 88 C 44 70, 76 58, 60 40 C 48 26, 68 16, 62 6"/>
-      <path class="s3" d="M90 88 C 74 70, 106 58, 90 40 C 78 26, 98 16, 92 6"/>
+      <path d="M30 88 C 14 70, 46 58, 30 40 C 18 26, 38 16, 32 6"/>
+      <path d="M60 88 C 44 70, 76 58, 60 40 C 48 26, 68 16, 62 6"/>
+      <path d="M90 88 C 74 70, 106 58, 90 40 C 78 26, 98 16, 92 6"/>
     </g>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
 </svg>
 
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 
 <header class="site-header" id="top">
@@ -40,6 +50,7 @@
     </button>
     <nav id="nav-links" class="nav-links" aria-label="القائمة الرئيسية">
       <a href="#about">عن دفا</a>
+      <a href="#signature">مشروباتنا</a>
       <a href="#menu">المنيو</a>
       <a href="#beans">البن</a>
       <a href="#visit">زورنا</a>
@@ -58,12 +69,13 @@
         <h1><span class="rise line">صباحك</span><span class="rise line"><span class="warm">أدفى<svg class="swash" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 50 4, 140 2, 196 14"/></svg></span> مع دفا</span></h1>
         <p class="lead rise">قهوة محضّرة بهدوء، ريحة بن طازة، وركن يريّحك. ابدأ يومك عندنا على مهلك.</p>
         <div class="hero-actions rise">
-          <a class="btn" href="#menu">شوف المنيو</a>
+          <a class="btn btn-arrow" href="#menu">شوف المنيو <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="btn btn-ghost" href="#visit">مواعيدنا وعنواننا</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="sun"></div>
+        <div class="ring"></div>
         <div class="beans-float"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="cup">
           <svg class="hero-steam" viewBox="0 0 120 110" fill="none" stroke-width="7" stroke-linecap="round">
@@ -80,8 +92,11 @@
           </div>
         </div>
         <div class="cup-shadow"></div>
+        <div class="chip chip-a"><span class="chip-dot"></span>تحميص متوسط</div>
+        <div class="chip chip-b"><span class="chip-dot"></span>حلويات طازة كل يوم</div>
       </div>
     </div>
+    <a class="scroll-cue" href="#about" aria-label="انزل لقسم عن دفا"><span>انزل</span><i></i></a>
   </section>
 
   <!-- TICKER -->
@@ -96,12 +111,14 @@
   <section class="section about" id="about">
     <div class="container about-grid">
       <div class="about-card">
+        <span class="frame" aria-hidden="true"></span>
         <svg class="about-steam" viewBox="0 0 120 96" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" aria-hidden="true">
           <path class="s1" d="M30 88 C 14 70, 46 58, 30 40 C 18 26, 38 16, 32 6"/>
           <path class="s2" d="M60 88 C 44 70, 76 58, 60 40 C 48 26, 68 16, 62 6"/>
           <path class="s3" d="M90 88 C 74 70, 106 58, 90 40 C 78 26, 98 16, 92 6"/>
         </svg>
         <svg class="about-mark" role="img" aria-label="دفا"><use href="#dafa-mark"/></svg>
+        <span class="about-tag" lang="en" dir="ltr">DAFA · CAFÉ</span>
       </div>
       <div>
         <p class="eyebrow">عن دفا</p>
@@ -112,6 +129,66 @@
           <li><strong>حلويات طازة</strong><span>بتتعمل كل يوم الصبح</span></li>
           <li><strong>جو هادي</strong><span>للشغل، القراءة، أو الدردشة</span></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RITUAL -->
+  <section class="section ritual" id="ritual">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">طريقتنا</p>
+        <h2>كل كوباية بتعدّي بتلات خطوات</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-no">١</span>
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="13" ry="18" transform="rotate(25 24 24)"/><path d="M19 9c8 8 2 22 10 30"/></svg>
+          <h3>نختار البن</h3>
+          <p>بن هاوس بلند بتحميص متوسط، طعمه متوازن وفيه لمسة كراميل وشوكولاتة.</p>
+        </li>
+        <li>
+          <span class="step-no">٢</span>
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 18h24l-3 22H15z"/><path d="M16 18l2-8h12l2 8"/><path d="M24 4v6M24 26v6"/></svg>
+          <h3>نطحن طازة</h3>
+          <p>بنطحن البن قبل التحضير على طول، عشان الريحة والطعم يفضلوا كاملين.</p>
+        </li>
+        <li>
+          <span class="step-no">٣</span>
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h26v8a11 11 0 0 1-11 11h-4A11 11 0 0 1 8 28z"/><path d="M34 22h3a4 4 0 0 1 0 8h-3"/><path d="M17 7c-2 3 2 5 0 8M25 7c-2 3 2 5 0 8"/></svg>
+          <h3>نحضّر على مهل</h3>
+          <p>كل كوباية بتتعمل لوحدها، بالمقادير المظبوطة ودرجة الحرارة الصح.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SIGNATURE -->
+  <section class="section signature" id="signature">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-light">اختيارات دفا</p>
+        <h2>مشروبات بتوقيعنا</h2>
+      </div>
+      <div class="sig-grid">
+        <article class="sig-card">
+          <div class="latte" aria-hidden="true"><span class="saucer"></span><span class="handle"></span><span class="cupc"><span class="coffee"><span class="art art-heart"></span></span></span></div>
+          <h3>سبانش لاتيه دفا</h3>
+          <p>إسبريسو مع لبن مكثف محلّى ولبن مخملي. مشروب البيت.</p>
+          <span class="price">[السعر]</span>
+        </article>
+        <article class="sig-card">
+          <div class="latte" aria-hidden="true"><span class="saucer"></span><span class="handle"></span><span class="cupc"><span class="coffee caramel"><span class="art art-swirl"></span></span></span></div>
+          <h3>كراميل ماكياتو</h3>
+          <p>طبقات لبن وإسبريسو، وعليه صوص كراميل.</p>
+          <span class="price">[السعر]</span>
+        </article>
+        <article class="sig-card">
+          <div class="latte" aria-hidden="true"><span class="saucer"></span><span class="handle"></span><span class="cupc"><span class="coffee dark"><span class="art art-tulip"></span></span></span></div>
+          <h3>فلات وايت</h3>
+          <p>دبل شوت ولبن ناعم. للي بيحب طعم القهوة واضح.</p>
+          <span class="price">[السعر]</span>
+        </article>
       </div>
     </div>
   </section>
@@ -130,31 +207,33 @@
         <button class="tab" role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1">حلويات</button>
       </div>
 
-      <div class="panel" role="tabpanel" id="panel-hot" aria-labelledby="tab-hot">
-        <ul class="menu-list">
-          <li><div><h3>إسبريسو</h3><p>شوت مركّز بكريمة ذهبي</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>أمريكانو</h3><p>إسبريسو مع مياه سخنة</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>كابتشينو</h3><p>إسبريسو، لبن، ورغوة كثيفة</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>لاتيه</h3><p>ناعم ولبنه أكتر</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>فلات وايت</h3><p>دبل شوت ولبن مخملي</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>سبانش لاتيه</h3><p>بلبن مكثف محلّى</p></div><span class="price">[السعر]</span></li>
-        </ul>
-      </div>
-      <div class="panel" role="tabpanel" id="panel-cold" aria-labelledby="tab-cold" hidden>
-        <ul class="menu-list">
-          <li><div><h3>آيس لاتيه</h3><p>إسبريسو، لبن، وتلج</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>آيس كراميل ماكياتو</h3><p>بصوص الكراميل</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>كولد برو</h3><p>منقوع على البارد ١٢ ساعة</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>آيس موكا</h3><p>إسبريسو وشوكولاتة</p></div><span class="price">[السعر]</span></li>
-        </ul>
-      </div>
-      <div class="panel" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet" hidden>
-        <ul class="menu-list">
-          <li><div><h3>كرواسون زبدة</h3><p>مقرمش من بره وطري من جوه</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>تشيز كيك</h3><p>بصوص الكراميل المملح</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>كوكيز شوكولاتة</h3><p>طازة كل يوم</p></div><span class="price">[السعر]</span></li>
-          <li><div><h3>كيكة بالقرفة</h3><p>مع القهوة ولا أحلى</p></div><span class="price">[السعر]</span></li>
-        </ul>
+      <div class="menu-board">
+        <div class="panel" role="tabpanel" id="panel-hot" aria-labelledby="tab-hot">
+          <ul class="menu-list">
+            <li><div class="item-row"><h3>إسبريسو</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>شوت مركّز بكريمة ذهبي</p></li>
+            <li><div class="item-row"><h3>أمريكانو</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>إسبريسو مع مياه سخنة</p></li>
+            <li><div class="item-row"><h3>كابتشينو</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>إسبريسو، لبن، ورغوة كثيفة</p></li>
+            <li><div class="item-row"><h3>لاتيه</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>ناعم ولبنه أكتر</p></li>
+            <li><div class="item-row"><h3>فلات وايت</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>دبل شوت ولبن مخملي</p></li>
+            <li><div class="item-row"><h3>سبانش لاتيه</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>بلبن مكثف محلّى</p></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-cold" aria-labelledby="tab-cold" hidden>
+          <ul class="menu-list">
+            <li><div class="item-row"><h3>آيس لاتيه</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>إسبريسو، لبن، وتلج</p></li>
+            <li><div class="item-row"><h3>آيس كراميل ماكياتو</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>بصوص الكراميل</p></li>
+            <li><div class="item-row"><h3>كولد برو</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>منقوع على البارد ١٢ ساعة</p></li>
+            <li><div class="item-row"><h3>آيس موكا</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>إسبريسو وشوكولاتة</p></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet" hidden>
+          <ul class="menu-list">
+            <li><div class="item-row"><h3>كرواسون زبدة</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>مقرمش من بره وطري من جوه</p></li>
+            <li><div class="item-row"><h3>تشيز كيك</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>بصوص الكراميل المملح</p></li>
+            <li><div class="item-row"><h3>كوكيز شوكولاتة</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>طازة كل يوم</p></li>
+            <li><div class="item-row"><h3>كيكة بالقرفة</h3><span class="dots"></span><span class="price">[السعر]</span></div><p>مع القهوة ولا أحلى</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -176,7 +255,12 @@
         <p class="eyebrow">خد دفا معاك البيت</p>
         <h2>بن دفا — هاوس بلند</h2>
         <p>نفس البن اللي بنحضّر بيه قهوتنا، في كيس ٢٥٠ جرام بتحميص متوسط. طعم متوازن فيه لمسة كراميل وشوكولاتة.</p>
-        <a class="btn" href="#visit">اطلبه من الكافيه</a>
+        <dl class="bean-notes">
+          <div><dt>التحميص</dt><dd>متوسط</dd></div>
+          <div><dt>الوزن</dt><dd>٢٥٠ جرام</dd></div>
+          <div><dt>الطعم</dt><dd>كراميل · شوكولاتة</dd></div>
+        </dl>
+        <a class="btn btn-arrow" href="#visit">اطلبه من الكافيه <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </div>
   </section>
@@ -185,7 +269,8 @@
   <section class="section visit" id="visit">
     <div class="container visit-grid">
       <div class="visit-card">
-        <h2>زورنا</h2>
+        <p class="eyebrow eyebrow-light">زورنا</p>
+        <h2>مستنيينك على قهوة</h2>
         <dl>
           <div><dt>العنوان</dt><dd>[عنوان الكافيه]</dd></div>
           <div><dt>المواعيد</dt><dd>كل يوم من [الساعة] لحد [الساعة]</dd></div>
@@ -197,7 +282,8 @@
         </div>
       </div>
       <div class="map" role="img" aria-label="مكان الخريطة">
-        <span>[مكان خريطة جوجل]</span>
+        <span class="pin" aria-hidden="true"></span>
+        <span class="map-label">[مكان خريطة جوجل]</span>
       </div>
     </div>
   </section>
@@ -205,27 +291,52 @@
 </main>
 
 <footer class="site-footer">
+  <svg class="footer-watermark" aria-hidden="true"><use href="#dafa-mark"/></svg>
   <div class="container footer-grid">
-    <a class="brand brand-light" href="#top" aria-label="دفا — ارجع لفوق">
-      <svg class="brand-steam" aria-hidden="true"><use href="#steam"/></svg>
-      <svg class="brand-mark" aria-hidden="true"><use href="#dafa-mark"/></svg>
-    </a>
-    <p>صباحات هادية وقهوة دافية.</p>
-    <div class="social">
-      <a href="#" aria-label="إنستجرام">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    <div class="footer-brand">
+      <a class="brand brand-light" href="#top" aria-label="دفا — ارجع لفوق">
+        <svg class="brand-steam" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="brand-mark" aria-hidden="true"><use href="#dafa-mark"/></svg>
       </a>
-      <a href="#" aria-label="فيسبوك">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
-      </a>
-      <a href="#" aria-label="تيك توك">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 3 2.5 5 5.5 5"/></svg>
-      </a>
+      <p>صباحات هادية وقهوة دافية.</p>
     </div>
+    <div class="footer-col">
+      <h3>زورنا</h3>
+      <p>[عنوان الكافيه]</p>
+      <p>كل يوم من [الساعة] لحد [الساعة]</p>
+    </div>
+    <div class="footer-col">
+      <h3>روابط</h3>
+      <ul class="footer-links">
+        <li><a href="#signature">مشروباتنا</a></li>
+        <li><a href="#menu">المنيو</a></li>
+        <li><a href="#beans">بن دفا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>تابعنا</h3>
+      <div class="social">
+        <a href="#" aria-label="إنستجرام">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" aria-label="فيسبوك">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+        </a>
+        <a href="#" aria-label="تيك توك">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 3 2.5 5 5.5 5"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
     <p class="copy" lang="en" dir="ltr">© <span id="year"></span> DAFA CAFÉ</p>
+    <a class="to-top" href="#top">لفوق <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<a class="wa-float" href="#" aria-label="كلّمنا على واتساب">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.8-1-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-1-1.8z"/></svg>
+</a>
+
 </body>
 </html>

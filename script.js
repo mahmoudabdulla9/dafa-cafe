@@ -11,9 +11,14 @@ links.addEventListener('click', (e) => {
   if (e.target.closest('a') && links.classList.contains('open')) toggle.click();
 });
 
-// Header border on scroll
+// Header border + reading progress on scroll
 const header = document.querySelector('.site-header');
-const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+const root = document.documentElement;
+const onScroll = () => {
+  header.classList.toggle('scrolled', window.scrollY > 8);
+  const max = root.scrollHeight - window.innerHeight;
+  root.style.setProperty('--p', max > 0 ? (window.scrollY / max).toFixed(4) : 0);
+};
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
