@@ -564,3 +564,23 @@ h2 { text-wrap: balance; }
   .hero-steam { width: 80px; height: 74px; }
   .ticker span { font-size: 1.1rem; }
 }
+
+/* full-bleed photo gallery */
+.gallery { padding-block: clamp(64px, 10vw, 120px) 0; background: var(--paper); }
+.g-grid { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(2, clamp(220px, 22vw, 340px)); gap: 8px; padding-inline: 8px; }
+.g-tile { position: relative; margin: 0; overflow: hidden; border-radius: 18px; background: var(--latte); }
+.g-tile.big { grid-column: span 2; grid-row: span 2; }
+.g-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.02); filter: saturate(.9) sepia(.08); transition: transform 1.2s cubic-bezier(.2, .7, .2, 1), filter .8s ease; }
+.g-tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(42, 29, 21, .7), transparent 45%); opacity: .85; pointer-events: none; }
+.g-tile figcaption { position: absolute; z-index: 1; inset-inline-start: 20px; bottom: 18px; color: var(--cream); font: 700 1.05rem var(--font-display); transform: translateY(6px); transition: transform .5s ease; }
+.g-tile.big figcaption { font-size: 1.5rem; inset-inline-start: 28px; bottom: 26px; }
+.g-tile:hover img { transform: scale(1.08); filter: saturate(1.05) sepia(0); }
+.g-tile:hover figcaption { transform: none; }
+.g-demo { position: absolute; top: 16px; inset-inline-end: 24px; z-index: 2; padding: 6px 14px; border-radius: 999px; background: rgba(250, 245, 238, .9); color: var(--ink-soft); font-size: .8rem; font-weight: 700; }
+@media (max-width: 760px) {
+  .g-grid { grid-template-columns: none; grid-template-rows: none; grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: 16px; gap: 10px; scrollbar-width: none; }
+  .g-grid::-webkit-scrollbar { display: none; }
+  .g-tile, .g-tile.big { grid-column: auto; grid-row: auto; aspect-ratio: 4 / 5; scroll-snap-align: center; }
+  .g-tile.big figcaption { font-size: 1.2rem; }
+  .g-demo { top: 12px; inset-inline-end: 28px; font-size: .72rem; }
+}
