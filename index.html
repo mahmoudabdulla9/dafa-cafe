@@ -10,12 +10,46 @@
   <meta property="og:locale" content="ar_EG">
   <meta property="og:title" content="دفا | Dafa Café">
   <meta property="og:description" content="قهوة محضّرة بهدوء، ريحة بن طازة، وركن يريّحك.">
+  <meta property="og:url" content="https://mahmoudabdulla9.github.io/dafa-cafe/">
+  <meta property="og:site_name" content="Dafa Café">
+  <meta property="og:image" content="https://mahmoudabdulla9.github.io/dafa-cafe/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="شعار دفا كافيه بألوان القهوة">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mahmoudabdulla9.github.io/dafa-cafe/">
+  <link rel="alternate" hreflang="ar" href="https://mahmoudabdulla9.github.io/dafa-cafe/">
+  <link rel="alternate" hreflang="en" href="https://mahmoudabdulla9.github.io/dafa-cafe/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://mahmoudabdulla9.github.io/dafa-cafe/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&family=Montserrat:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="script.js?v=3" defer></script>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Tajawal:wght@400;500;700&family=Montserrat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="script.js?v=6" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "دفا | Dafa Café",
+    "alternateName": "Dafa Café",
+    "url": "https://mahmoudabdulla9.github.io/dafa-cafe/",
+    "image": "https://mahmoudabdulla9.github.io/dafa-cafe/og-image.jpg",
+    "logo": "https://mahmoudabdulla9.github.io/dafa-cafe/favicon.svg",
+    "description": "كافيه هادي لصباحات دافية: قهوة مختصة، حلويات طازة، وجو يريّح.",
+    "servesCuisine": ["Coffee", "Desserts"],
+    "priceRange": "EGP 55–135",
+    "currenciesAccepted": "EGP",
+    "hasMenu": "https://mahmoudabdulla9.github.io/dafa-cafe/#menu",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "08:00",
+      "closes": "23:59"
+    }]
+  }
+  </script>
 </head>
 <body>
 
@@ -41,10 +75,13 @@
 
 <header class="site-header" id="top">
   <div class="container nav">
-    <a class="brand" href="#top" aria-label="دفا — الصفحة الرئيسية">
-      <svg class="brand-steam" aria-hidden="true"><use href="#steam"/></svg>
-      <svg class="brand-mark" aria-hidden="true"><use href="#dafa-mark"/></svg>
-    </a>
+    <div class="brand-wrap">
+      <a class="brand" href="#top" aria-label="دفا — الصفحة الرئيسية">
+        <svg class="brand-steam" aria-hidden="true"><use href="#steam"/></svg>
+        <svg class="brand-mark" aria-hidden="true"><use href="#dafa-mark"/></svg>
+      </a>
+      <span class="open-badge" data-open-status hidden></span>
+    </div>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="فتح القائمة">
       <span></span><span></span><span></span>
     </button>
@@ -54,7 +91,8 @@
       <a href="#menu">المنيو</a>
       <a href="#beans">البن</a>
       <a href="#visit">زورنا</a>
-      <a class="btn btn-small" href="#visit">اطلب دلوقتي</a>
+      <a class="lang-switch" href="en.html" hreflang="en" lang="en">EN</a>
+      <a class="btn btn-small" href="#menu">اطلب دلوقتي</a>
     </nav>
   </div>
 </header>
@@ -171,19 +209,19 @@
         <h2>مشروبات بتوقيعنا</h2>
       </div>
       <div class="sig-grid">
-        <article class="sig-card">
+        <article class="sig-card" data-name="سبانش لاتيه دفا" data-prices="110">
           <div class="latte" aria-hidden="true"><span class="saucer"></span><span class="handle"></span><span class="cupc"><span class="coffee"><span class="art art-heart"></span></span></span></div>
           <h3>سبانش لاتيه دفا</h3>
           <p>إسبريسو مع لبن مكثف محلّى ولبن مخملي. مشروب البيت.</p>
           <span class="price"><b>110</b> ج.م</span>
         </article>
-        <article class="sig-card">
+        <article class="sig-card" data-name="كراميل ماكياتو" data-prices="115">
           <div class="latte" aria-hidden="true"><span class="saucer"></span><span class="handle"></span><span class="cupc"><span class="coffee caramel"><span class="art art-swirl"></span></span></span></div>
           <h3>كراميل ماكياتو</h3>
           <p>طبقات لبن وإسبريسو، وعليه صوص كراميل.</p>
           <span class="price"><b>115</b> ج.م</span>
         </article>
-        <article class="sig-card">
+        <article class="sig-card" data-name="فلات وايت" data-prices="95">
           <div class="latte" aria-hidden="true"><span class="saucer"></span><span class="handle"></span><span class="cupc"><span class="coffee dark"><span class="art art-tulip"></span></span></span></div>
           <h3>فلات وايت</h3>
           <p>دبل شوت ولبن ناعم. للي بيحب طعم القهوة واضح.</p>
@@ -210,28 +248,28 @@
       <div class="menu-board">
         <div class="panel" role="tabpanel" id="panel-hot" aria-labelledby="tab-hot">
           <ul class="menu-list">
-            <li class="dish"><img src="https://images.unsplash.com/photo-1610889556528-9a770e32642f?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="فنجان إسبريسو"><div class="dish-body"><div class="item-row"><h3>إسبريسو</h3><span class="dots"></span><span class="price"><b>60</b> ج.م</span></div><p>شوت مركّز بكريمة ذهبي</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="كوباية أمريكانو"><div class="dish-body"><div class="item-row"><h3>أمريكانو</h3><span class="dots"></span><span class="price"><b>70</b> ج.م</span></div><p>إسبريسو مع مياه سخنة</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="كابتشينو برغوة"><div class="dish-body"><div class="item-row"><h3>كابتشينو</h3><span class="dots"></span><span class="price"><b>85</b> ج.م</span></div><p>إسبريسو، لبن، ورغوة كثيفة</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="لاتيه بيتصب فيه اللبن"><div class="dish-body"><div class="item-row"><h3>لاتيه</h3><span class="dots"></span><span class="price"><b>90</b> ج.م</span></div><p>ناعم ولبنه أكتر</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="فلات وايت"><div class="dish-body"><div class="item-row"><h3>فلات وايت</h3><span class="dots"></span><span class="price"><b>95</b> ج.م</span></div><p>دبل شوت ولبن مخملي</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1609595428024-d5eec1a1af06?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="سبانش لاتيه بلاتيه آرت"><div class="dish-body"><div class="item-row"><h3>سبانش لاتيه</h3><span class="dots"></span><span class="price"><b>110</b> ج.م</span></div><p>بلبن مكثف محلّى</p></div></li>
+            <li class="dish" data-name="إسبريسو" data-prices="60|75" data-sizes="سنجل|دبل" data-default="0"><img src="https://images.unsplash.com/photo-1610889556528-9a770e32642f?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="فنجان إسبريسو"><div class="dish-body"><div class="item-row"><h3>إسبريسو</h3><span class="dots"></span><span class="price"><b>60</b> ج.م</span></div><p>شوت مركّز بكريمة ذهبي</p></div></li>
+            <li class="dish" data-name="أمريكانو" data-prices="60|70|80" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="كوباية أمريكانو"><div class="dish-body"><div class="item-row"><h3>أمريكانو</h3><span class="dots"></span><span class="price"><b>70</b> ج.م</span></div><p>إسبريسو مع مياه سخنة</p></div></li>
+            <li class="dish" data-name="كابتشينو" data-prices="75|85|100" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="كابتشينو برغوة"><div class="dish-body"><div class="item-row"><h3>كابتشينو</h3><span class="dots"></span><span class="price"><b>85</b> ج.م</span></div><p>إسبريسو، لبن، ورغوة كثيفة</p></div></li>
+            <li class="dish" data-name="لاتيه" data-prices="80|90|105" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="لاتيه بيتصب فيه اللبن"><div class="dish-body"><div class="item-row"><h3>لاتيه</h3><span class="dots"></span><span class="price"><b>90</b> ج.م</span></div><p>ناعم ولبنه أكتر</p></div></li>
+            <li class="dish" data-name="فلات وايت" data-prices="95"><img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="فلات وايت"><div class="dish-body"><div class="item-row"><h3>فلات وايت</h3><span class="dots"></span><span class="price"><b>95</b> ج.م</span></div><p>دبل شوت ولبن مخملي</p></div></li>
+            <li class="dish" data-name="سبانش لاتيه" data-prices="95|110|125" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1609595428024-d5eec1a1af06?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="سبانش لاتيه بلاتيه آرت"><div class="dish-body"><div class="item-row"><h3>سبانش لاتيه</h3><span class="dots"></span><span class="price"><b>110</b> ج.م</span></div><p>بلبن مكثف محلّى</p></div></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="panel-cold" aria-labelledby="tab-cold" hidden>
           <ul class="menu-list">
-            <li class="dish"><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="آيس لاتيه في كوباية إزاز"><div class="dish-body"><div class="item-row"><h3>آيس لاتيه</h3><span class="dots"></span><span class="price"><b>100</b> ج.م</span></div><p>إسبريسو، لبن، وتلج</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="آيس كراميل ماكياتو"><div class="dish-body"><div class="item-row"><h3>آيس كراميل ماكياتو</h3><span class="dots"></span><span class="price"><b>120</b> ج.م</span></div><p>بصوص الكراميل</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="كولد برو بالتلج"><div class="dish-body"><div class="item-row"><h3>كولد برو</h3><span class="dots"></span><span class="price"><b>110</b> ج.م</span></div><p>منقوع على البارد ١٢ ساعة</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1642647391072-6a2416f048e5?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="آيس موكا"><div class="dish-body"><div class="item-row"><h3>آيس موكا</h3><span class="dots"></span><span class="price"><b>115</b> ج.م</span></div><p>إسبريسو وشوكولاتة</p></div></li>
+            <li class="dish" data-name="آيس لاتيه" data-prices="90|100|115" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="آيس لاتيه في كوباية إزاز"><div class="dish-body"><div class="item-row"><h3>آيس لاتيه</h3><span class="dots"></span><span class="price"><b>100</b> ج.م</span></div><p>إسبريسو، لبن، وتلج</p></div></li>
+            <li class="dish" data-name="آيس كراميل ماكياتو" data-prices="105|120|135" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="آيس كراميل ماكياتو"><div class="dish-body"><div class="item-row"><h3>آيس كراميل ماكياتو</h3><span class="dots"></span><span class="price"><b>120</b> ج.م</span></div><p>بصوص الكراميل</p></div></li>
+            <li class="dish" data-name="كولد برو" data-prices="95|110|125" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="كولد برو بالتلج"><div class="dish-body"><div class="item-row"><h3>كولد برو</h3><span class="dots"></span><span class="price"><b>110</b> ج.م</span></div><p>منقوع على البارد ١٢ ساعة</p></div></li>
+            <li class="dish" data-name="آيس موكا" data-prices="100|115|130" data-sizes="صغير|وسط|كبير" data-default="1"><img src="https://images.unsplash.com/photo-1642647391072-6a2416f048e5?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="آيس موكا"><div class="dish-body"><div class="item-row"><h3>آيس موكا</h3><span class="dots"></span><span class="price"><b>115</b> ج.م</span></div><p>إسبريسو وشوكولاتة</p></div></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet" hidden>
           <ul class="menu-list">
-            <li class="dish"><img src="https://images.unsplash.com/photo-1691480162735-9b91238080f6?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="كرواسون زبدة"><div class="dish-body"><div class="item-row"><h3>كرواسون زبدة</h3><span class="dots"></span><span class="price"><b>65</b> ج.م</span></div><p>مقرمش من بره وطري من جوه</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="قطعة تشيز كيك"><div class="dish-body"><div class="item-row"><h3>تشيز كيك</h3><span class="dots"></span><span class="price"><b>120</b> ج.م</span></div><p>بصوص الكراميل المملح</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="كوكيز بالشوكولاتة"><div class="dish-body"><div class="item-row"><h3>كوكيز شوكولاتة</h3><span class="dots"></span><span class="price"><b>55</b> ج.م</span></div><p>طازة كل يوم</p></div></li>
-            <li class="dish"><img src="https://images.unsplash.com/photo-1585190775852-3e6bb2b80184?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" alt="سينامون رول"><div class="dish-body"><div class="item-row"><h3>سينامون رول</h3><span class="dots"></span><span class="price"><b>75</b> ج.م</span></div><p>بالقرفة والجليز، مع القهوة ولا أحلى</p></div></li>
+            <li class="dish" data-name="كرواسون زبدة" data-prices="65"><img src="https://images.unsplash.com/photo-1691480162735-9b91238080f6?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="كرواسون زبدة"><div class="dish-body"><div class="item-row"><h3>كرواسون زبدة</h3><span class="dots"></span><span class="price"><b>65</b> ج.م</span></div><p>مقرمش من بره وطري من جوه</p></div></li>
+            <li class="dish" data-name="تشيز كيك" data-prices="120"><img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="قطعة تشيز كيك"><div class="dish-body"><div class="item-row"><h3>تشيز كيك</h3><span class="dots"></span><span class="price"><b>120</b> ج.م</span></div><p>بصوص الكراميل المملح</p></div></li>
+            <li class="dish" data-name="كوكيز شوكولاتة" data-prices="55"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="كوكيز بالشوكولاتة"><div class="dish-body"><div class="item-row"><h3>كوكيز شوكولاتة</h3><span class="dots"></span><span class="price"><b>55</b> ج.م</span></div><p>طازة كل يوم</p></div></li>
+            <li class="dish" data-name="سينامون رول" data-prices="75"><img src="https://images.unsplash.com/photo-1585190775852-3e6bb2b80184?w=360&h=360&fit=crop&auto=format&q=70" width="112" height="112" loading="lazy" decoding="async" alt="سينامون رول"><div class="dish-body"><div class="item-row"><h3>سينامون رول</h3><span class="dots"></span><span class="price"><b>75</b> ج.م</span></div><p>بالقرفة والجليز، مع القهوة ولا أحلى</p></div></li>
           </ul>
         </div>
       </div>
@@ -273,12 +311,12 @@
         <h2>مستنيينك على قهوة</h2>
         <dl>
           <div><dt>العنوان</dt><dd>[عنوان الكافيه]</dd></div>
-          <div><dt>المواعيد</dt><dd>كل يوم من [الساعة] لحد [الساعة]</dd></div>
+          <div><dt>المواعيد</dt><dd><span data-hours>كل يوم من 8 الصبح لحد 12 بالليل</span> <span class="open-badge open-badge-light" data-open-status hidden></span></dd></div>
           <div><dt>للطلبات</dt><dd><a href="tel:[رقم التليفون]" dir="ltr">[رقم التليفون]</a></dd></div>
         </dl>
         <div class="hero-actions">
-          <a class="btn btn-light" href="#" aria-label="افتح موقع دفا على الخريطة">افتح الخريطة</a>
-          <a class="btn btn-ghost-light" href="#">واتساب</a>
+          <a class="btn btn-light" href="#" data-map aria-label="افتح موقع دفا على الخريطة">افتح الخريطة</a>
+          <a class="btn btn-ghost-light" href="#" data-wa>واتساب</a>
         </div>
       </div>
       <div class="map" role="img" aria-label="مكان الخريطة">
@@ -303,7 +341,7 @@
     <div class="footer-col">
       <h3>زورنا</h3>
       <p>[عنوان الكافيه]</p>
-      <p>كل يوم من [الساعة] لحد [الساعة]</p>
+      <p data-hours>كل يوم من 8 الصبح لحد 12 بالليل</p>
     </div>
     <div class="footer-col">
       <h3>روابط</h3>
@@ -334,7 +372,7 @@
   </div>
 </footer>
 
-<a class="wa-float" href="#" aria-label="كلّمنا على واتساب">
+<a class="wa-float" href="#" data-wa aria-label="كلّمنا على واتساب">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.8-1-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-1-1.8z"/></svg>
 </a>
 

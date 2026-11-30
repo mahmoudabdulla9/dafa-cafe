@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahmoudabdulla9.github.io/dafa-cafe/sitemap.xml
