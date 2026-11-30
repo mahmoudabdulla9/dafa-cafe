@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دفا | Dafa Café</title>
+  <meta name="description" content="دفا — كافيه هادي لصباحات دافية. قهوة مختصة، حلويات طازة، وجو يريّح.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&family=Montserrat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Logo shapes, reused everywhere with <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="dafa-mark" viewBox="0 -210 380 215">
+    <path fill="currentColor" d="M16.25 0Q16.25 0 13.75 -0.13Q11.25 -0.25 8.75 -1.5Q6.25 -2.75 6.25 -5.75L6.25 -192.25L41.25 -200L41.25 -35L61.25 -35L61.25 0L16.25 0ZM113.75 -135.5Q107.75 -135.5 103.5 -139.75Q99.25 -144 99.25 -150Q99.25 -156 103.5 -160.25Q107.75 -164.5 113.75 -164.5Q119.75 -164.5 124 -160.25Q128.25 -156 128.25 -150Q128.25 -144 124 -139.75Q119.75 -135.5 113.75 -135.5ZM51.25 0L51.25 -35L121.25 -35L121.25 -67L156.25 -85L156.25 -5.75Q156.25 -2.75 153.75 -1.5Q151.25 -0.25 148.75 -0.13Q146.25 0 146.25 0L51.25 0ZM114.06 -42.5Q102.38 -42.5 92.69 -48.25Q83 -54 77.13 -63.7Q71.25 -73.41 71.25 -84.94Q71.25 -96.75 77.13 -106.43Q83 -116.11 92.75 -121.81Q102.5 -127.5 114.13 -127.5Q125.75 -127.5 135.25 -121.75Q144.75 -116 150.5 -106.42Q156.25 -96.84 156.25 -85Q156.25 -73.25 150.5 -63.63Q144.75 -54 135.25 -48.25Q125.75 -42.5 114.06 -42.5ZM114 -77.5Q117.25 -77.5 119.25 -79.67Q121.25 -81.85 121.25 -85Q121.25 -88.15 119.25 -90.33Q117.25 -92.5 114 -92.5Q110.74 -92.5 108.5 -90.33Q106.25 -88.15 106.25 -85Q106.25 -81.85 108.5 -79.67Q110.74 -77.5 114 -77.5ZM168.75 0L189.75 -35L338.75 -35Q339 -41.75 334.63 -45.88Q330.25 -50 316.25 -50L196.25 -50L235.25 -115L237.75 -113.25L224.75 -85L316.25 -85Q334.75 -85 346 -79.75Q357.25 -74.5 363.130 -65.75Q369 -57 371.25 -46.5Q373.5 -36 373.63 -25.38Q373.75 -14.75 373.75 -5.75Q373.75 -2.75 371.25 -1.5Q368.75 -0.25 366.25 -0.13Q363.75 0 363.75 0L168.75 0Z"/>
+  </symbol>
+  <symbol id="steam" viewBox="0 0 120 96">
+    <g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round">
+      <path class="s1" d="M30 88 C 14 70, 46 58, 30 40 C 18 26, 38 16, 32 6"/>
+      <path class="s2" d="M60 88 C 44 70, 76 58, 60 40 C 48 26, 68 16, 62 6"/>
+      <path class="s3" d="M90 88 C 74 70, 106 58, 90 40 C 78 26, 98 16, 92 6"/>
+    </g>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="دفا — الصفحة الرئيسية">
+      <svg class="brand-steam" aria-hidden="true"><use href="#steam"/></svg>
+      <svg class="brand-mark" aria-hidden="true"><use href="#dafa-mark"/></svg>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="القائمة الرئيسية">
+      <a href="#about">عن دفا</a>
+      <a href="#menu">المنيو</a>
+      <a href="#beans">البن</a>
+      <a href="#visit">زورنا</a>
+      <a class="btn btn-small" href="#visit">اطلب دلوقتي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow rise" lang="en" dir="ltr">DAFA · CAFÉ</p>
+        <h1><span class="rise line">صباحك</span><span class="rise line"><span class="warm">أدفى<svg class="swash" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 50 4, 140 2, 196 14"/></svg></span> مع دفا</span></h1>
+        <p class="lead rise">قهوة محضّرة بهدوء، ريحة بن طازة، وركن يريّحك. ابدأ يومك عندنا على مهلك.</p>
+        <div class="hero-actions rise">
+          <a class="btn" href="#menu">شوف المنيو</a>
+          <a class="btn btn-ghost" href="#visit">مواعيدنا وعنواننا</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="beans-float"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cup">
+          <svg class="hero-steam" viewBox="0 0 120 110" fill="none" stroke-width="7" stroke-linecap="round">
+            <path class="w1" d="M30 104 C 14 84, 46 70, 30 50 C 18 34, 38 22, 32 8"/>
+            <path class="w2" d="M60 104 C 44 84, 76 70, 60 50 C 48 34, 68 22, 62 8"/>
+            <path class="w3" d="M90 104 C 74 84, 106 70, 90 50 C 78 34, 98 22, 92 8"/>
+          </svg>
+          <div class="cup-lid"></div>
+          <div class="cup-body">
+            <div class="cup-sleeve">
+              <svg class="cup-steam"><use href="#steam"/></svg>
+              <svg class="cup-mark"><use href="#dafa-mark"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="cup-shadow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>قهوة مختصة</span><i></i><span>حلويات طازة كل يوم</span><i></i><span>صباحات هادية</span><i></i><span>بن هاوس بلند</span><i></i><span>ركن للشغل والقراءة</span><i></i>
+      <span>قهوة مختصة</span><i></i><span>حلويات طازة كل يوم</span><i></i><span>صباحات هادية</span><i></i><span>بن هاوس بلند</span><i></i><span>ركن للشغل والقراءة</span><i></i>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-card">
+        <svg class="about-steam" viewBox="0 0 120 96" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" aria-hidden="true">
+          <path class="s1" d="M30 88 C 14 70, 46 58, 30 40 C 18 26, 38 16, 32 6"/>
+          <path class="s2" d="M60 88 C 44 70, 76 58, 60 40 C 48 26, 68 16, 62 6"/>
+          <path class="s3" d="M90 88 C 74 70, 106 58, 90 40 C 78 26, 98 16, 92 6"/>
+        </svg>
+        <svg class="about-mark" role="img" aria-label="دفا"><use href="#dafa-mark"/></svg>
+      </div>
+      <div>
+        <p class="eyebrow">عن دفا</p>
+        <h2>مكان صغير… وإحساس كبير بالدفا</h2>
+        <p>دفا اتعمل عشان يبقى الركن اللي ترتاح فيه الصبح. بنختار البن بعناية، ونحضّر كل كوباية كأنها ليك لوحدك، في جو هادي بألوان القهوة الدافية.</p>
+        <ul class="features">
+          <li><strong>بن مختار</strong><span>تحميص متوسط بطعم متوازن</span></li>
+          <li><strong>حلويات طازة</strong><span>بتتعمل كل يوم الصبح</span></li>
+          <li><strong>جو هادي</strong><span>للشغل، القراءة، أو الدردشة</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">المنيو</p>
+        <h2>اختار مزاجك النهارده</h2>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="أقسام المنيو">
+        <button class="tab" role="tab" id="tab-hot" aria-controls="panel-hot" aria-selected="true">قهوة سخنة</button>
+        <button class="tab" role="tab" id="tab-cold" aria-controls="panel-cold" aria-selected="false" tabindex="-1">قهوة ساقعة</button>
+        <button class="tab" role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1">حلويات</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-hot" aria-labelledby="tab-hot">
+        <ul class="menu-list">
+          <li><div><h3>إسبريسو</h3><p>شوت مركّز بكريمة ذهبي</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>أمريكانو</h3><p>إسبريسو مع مياه سخنة</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>كابتشينو</h3><p>إسبريسو، لبن، ورغوة كثيفة</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>لاتيه</h3><p>ناعم ولبنه أكتر</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>فلات وايت</h3><p>دبل شوت ولبن مخملي</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>سبانش لاتيه</h3><p>بلبن مكثف محلّى</p></div><span class="price">[السعر]</span></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-cold" aria-labelledby="tab-cold" hidden>
+        <ul class="menu-list">
+          <li><div><h3>آيس لاتيه</h3><p>إسبريسو، لبن، وتلج</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>آيس كراميل ماكياتو</h3><p>بصوص الكراميل</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>كولد برو</h3><p>منقوع على البارد ١٢ ساعة</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>آيس موكا</h3><p>إسبريسو وشوكولاتة</p></div><span class="price">[السعر]</span></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet" hidden>
+        <ul class="menu-list">
+          <li><div><h3>كرواسون زبدة</h3><p>مقرمش من بره وطري من جوه</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>تشيز كيك</h3><p>بصوص الكراميل المملح</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>كوكيز شوكولاتة</h3><p>طازة كل يوم</p></div><span class="price">[السعر]</span></li>
+          <li><div><h3>كيكة بالقرفة</h3><p>مع القهوة ولا أحلى</p></div><span class="price">[السعر]</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEANS -->
+  <section class="section beans" id="beans">
+    <div class="container beans-grid">
+      <div class="pouch" aria-hidden="true">
+        <div class="pouch-top"></div>
+        <div class="pouch-body">
+          <svg class="pouch-steam"><use href="#steam"/></svg>
+          <svg class="pouch-mark"><use href="#dafa-mark"/></svg>
+          <span class="pouch-line"></span>
+          <span class="pouch-label" lang="en" dir="ltr">HOUSE BLEND</span>
+          <span class="pouch-sub" lang="en" dir="ltr">250 G · MEDIUM ROAST</span>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow">خد دفا معاك البيت</p>
+        <h2>بن دفا — هاوس بلند</h2>
+        <p>نفس البن اللي بنحضّر بيه قهوتنا، في كيس ٢٥٠ جرام بتحميص متوسط. طعم متوازن فيه لمسة كراميل وشوكولاتة.</p>
+        <a class="btn" href="#visit">اطلبه من الكافيه</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section visit" id="visit">
+    <div class="container visit-grid">
+      <div class="visit-card">
+        <h2>زورنا</h2>
+        <dl>
+          <div><dt>العنوان</dt><dd>[عنوان الكافيه]</dd></div>
+          <div><dt>المواعيد</dt><dd>كل يوم من [الساعة] لحد [الساعة]</dd></div>
+          <div><dt>للطلبات</dt><dd><a href="tel:[رقم التليفون]" dir="ltr">[رقم التليفون]</a></dd></div>
+        </dl>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#" aria-label="افتح موقع دفا على الخريطة">افتح الخريطة</a>
+          <a class="btn btn-ghost-light" href="#">واتساب</a>
+        </div>
+      </div>
+      <div class="map" role="img" aria-label="مكان الخريطة">
+        <span>[مكان خريطة جوجل]</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <a class="brand brand-light" href="#top" aria-label="دفا — ارجع لفوق">
+      <svg class="brand-steam" aria-hidden="true"><use href="#steam"/></svg>
+      <svg class="brand-mark" aria-hidden="true"><use href="#dafa-mark"/></svg>
+    </a>
+    <p>صباحات هادية وقهوة دافية.</p>
+    <div class="social">
+      <a href="#" aria-label="إنستجرام">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" aria-label="فيسبوك">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+      </a>
+      <a href="#" aria-label="تيك توك">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 3 2.5 5 5.5 5"/></svg>
+      </a>
+    </div>
+    <p class="copy" lang="en" dir="ltr">© <span id="year"></span> DAFA CAFÉ</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
