@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════ */
 const DAFA = {
   whatsapp: '',              // café WhatsApp number with country code, digits only, e.g. '201001234567'
-  maps: '',                  // Google Maps link of the café
+  maps: 'https://maps.google.com/?q=Cairo,Egypt', // Google Maps link of the café (sample: Cairo)
   hours: { open: '08:00', close: '24:00' }, // daily hours (24h). Sample hours for now.
   timezone: 'Africa/Cairo',
 };
